@@ -1,0 +1,66 @@
+# ----------------------
+# Python
+# ----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+*.env
+*.venv
+
+# Bytecode cache
+*.pyc
+*.pkl
+
+# Logs
+*.log
+*.out
+
+# ----------------------
+# Data & Artifacts
+# ----------------------
+data/*
+!data/calories_map.csv   # keep the calories mapping file
+artifacts/*
+!artifacts/.gitkeep      # keep placeholder if you want repo clean
+mlruns/
+runs/
+
+# Large datasets
+*.zip
+*.tar
+*.tar.gz
+*.h5
+*.pt
+*.onnx
+
+# ----------------------
+# OS / Editor
+# ----------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ----------------------
+# Docker
+# ----------------------
+docker/*.log
+*.pid
+*.sock
+
+# ----------------------
+# Streamlit cache
+# ----------------------
+.streamlit/

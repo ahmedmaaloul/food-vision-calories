@@ -1,0 +1,23 @@
+# Core ML / DL
+torch>=2.3
+torchvision>=0.18
+
+# API
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart    # for file uploads
+
+# UI
+streamlit
+requests
+
+# Experiment tracking
+mlflow
+
+# Data & Utils
+pandas
+numpy
+scikit-learn
+pillow              # image loading
+matplotlib

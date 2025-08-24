@@ -1,0 +1,27 @@
+version: "3.9"
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.api
+    image: foodvision_api:latest
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../artifacts:/app/artifacts:ro
+      - ../data/calories_map.csv:/app/data/calories_map.csv:ro
+
+  ui:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.ui
+    image: foodvision_ui:latest
+    ports:
+      - "8501:8501"
+    environment:
+      - API_URL=http://api:8000/predict
+    volumes:
+      - ../artifacts:/app/artifacts:ro
+      - ../data/calories_map.csv:/app/data/calories_map.csv:ro
+    depends_on:
+      - api
